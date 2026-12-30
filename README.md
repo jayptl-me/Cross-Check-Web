@@ -45,6 +45,8 @@ Hardcoded configuration to review before deploying anywhere real:
 | WalletConnect project ID | `src/providers/Web3Provider.tsx` | bundled in source |
 | Storage keys | `useGovernance.ts`, `App.tsx` | `governdao_*` in localStorage |
 
-## License
+## Security and licence
+
+Treat the Sepolia configuration, bundled project identifier and local demo fallback as development settings. Do not sign a transaction you have not reviewed, and report vulnerabilities privately through [SECURITY.md](SECURITY.md).
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
